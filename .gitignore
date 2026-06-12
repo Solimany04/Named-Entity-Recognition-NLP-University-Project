@@ -1,0 +1,18 @@
+# Models and large files
+ner_distilbert_model/
+NLP/my_local_ner_model/
+*.zip
+*.pt
+*.bin
+*.h5
+*.safetensors
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache and environments
+__pycache__/
+*.pyc
+venv/
+env/
+.env
